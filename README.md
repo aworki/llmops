@@ -158,6 +158,7 @@
 | [Cortex.cpp](https://github.com/janhq/cortex.cpp) | Local AI API Platform | ![Stars](https://img.shields.io/github/stars/janhq/cortex.cpp?style=flat-square) |
 | [LoRAX](https://github.com/predibase/lorax) | Multi-LoRA inference server | ![Stars](https://img.shields.io/github/stars/predibase/lorax?style=flat-square) |
 | [MInference](https://github.com/microsoft/minference) | Speed up long-context LLM inference | ![Stars](https://img.shields.io/github/stars/microsoft/minference?style=flat-square) |
+| [KV Cache Store](https://github.com/kvcachestore/kvcdn) | Hosted KV-cache artifact registry plus an open-source Rust CLI. Precompute attention states once, verify them bit-exact, and reuse them across RAG and long-context prompts to cut prefill cost and latency. Free tier: 20 artifacts. | ![Stars](https://img.shields.io/github/stars/kvcachestore/kvcdn?style=flat-square) |
 | [ipex-llm](https://github.com/intel-analytics/ipex-llm) | Accelerate LLM inference on Intel hardware | ![Stars](https://img.shields.io/github/stars/intel-analytics/ipex-llm?style=flat-square) |
 
 ### Inference Platforms
